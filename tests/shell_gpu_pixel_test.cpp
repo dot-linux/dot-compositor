@@ -28,8 +28,8 @@
 #include "wm/window.h"
 #include "wm/window_manager.h"
 
-using namespace cutefish;
-using namespace cutefish::render;
+using namespace dot;
+using namespace dot::render;
 
 namespace {
 

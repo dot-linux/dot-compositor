@@ -9,11 +9,11 @@
 #include <memory>
 #include <vector>
 
-namespace cutefish::wm {
+namespace dot::wm {
 class QuitAll;
 }
 
-namespace cutefish::session {
+namespace dot::session {
 
 class ApplicationsService
 {
@@ -42,4 +42,4 @@ private:
     bool m_registered = false;
 };
 
-} // namespace cutefish::session
+} // namespace dot::session

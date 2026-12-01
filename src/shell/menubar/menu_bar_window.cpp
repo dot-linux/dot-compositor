@@ -19,7 +19,7 @@
 #include "base/i18n.h"
 #include "base/locale.h"
 #include "core/main_loop.h"
-#include "cutefish/powerprofiles/power_profiles.h"
+#include "dot/powerprofiles/power_profiles.h"
 #include "shell/shell_window.h"
 #include "shell/menubar/clock_format.h"
 #include "shell/menubar/device_usage.h"
@@ -38,9 +38,9 @@
 #include "wm/window.h"
 #include "wm/window_manager.h"
 
-using cutefish::i18n::tr;
+using dot::i18n::tr;
 
-namespace cutefish::shell {
+namespace dot::shell {
 
 using Panel = MenuBarPanels::Panel;
 
@@ -646,4 +646,4 @@ ui::RectF MenuBarWindow::availableGeometry() const
             double(area.height())};
 }
 
-} // namespace cutefish::shell
+} // namespace dot::shell

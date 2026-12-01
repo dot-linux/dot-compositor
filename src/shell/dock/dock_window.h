@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_DOCK_DOCK_WINDOW_H_
-#define CUTEFISH_SHELL_DOCK_DOCK_WINDOW_H_
+#ifndef DOT_SHELL_DOCK_DOCK_WINDOW_H_
+#define DOT_SHELL_DOCK_DOCK_WINDOW_H_
 
 #include <cstdint>
 #include <map>
@@ -27,22 +27,22 @@
 #include "ui/geometry.h"
 #include "shell/shell.h"
 
-namespace cutefish::base::dbus {
+namespace dot::base::dbus {
 class Connection;
 }
 
-namespace cutefish::compositor {
+namespace dot::compositor {
 class MenuModel;
 }
 
-namespace cutefish::ui {
+namespace dot::ui {
 class DropOffer;
 class Menu;
 struct PointerEvent;
 class View;
-} // namespace cutefish::ui
+} // namespace dot::ui
 
-namespace cutefish::shell {
+namespace dot::shell {
 
 class Dock;
 class DockIcon;
@@ -85,9 +85,9 @@ public:
     ui::Menu *openMenu() const { return m_menuOpen ? m_menu.get() : nullptr; }
     const DockMagnifier &magnifier() const { return m_magnifier; }
 
-    static constexpr const char *kApplicationMime = "application/x-cutefish-dock-app-id";
-    static constexpr const char *kWindowMime = "application/x-cutefish-dock-window-id";
-    static constexpr const char *kDesktopMime = "application/x-cutefish-desktop-id";
+    static constexpr const char *kApplicationMime = "application/x-dot-dock-app-id";
+    static constexpr const char *kWindowMime = "application/x-dot-dock-window-id";
+    static constexpr const char *kDesktopMime = "application/x-dot-desktop-id";
 
     DockPresentation *applicationPresentation() const { return m_applications.get(); }
     DockPresentation *minimizedPresentation() const { return m_minimized.get(); }
@@ -270,6 +270,6 @@ private:
     std::vector<base::Subscription> m_subscriptions;
 };
 
-} // namespace cutefish::shell
+} // namespace dot::shell
 
-#endif // CUTEFISH_SHELL_DOCK_DOCK_WINDOW_H_
+#endif // DOT_SHELL_DOCK_DOCK_WINDOW_H_

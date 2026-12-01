@@ -5,15 +5,15 @@
 // Upstream: chromium/src/components/exo/wayland/wayland_touch_delegate.h
 // Revision: 7acd40ddefff49c9d36144999aafdbb674dbd07a
 
-#ifndef CUTEFISH_WAYLAND_PROTOCOLS_WAYLAND_TOUCH_DELEGATE_H_
-#define CUTEFISH_WAYLAND_PROTOCOLS_WAYLAND_TOUCH_DELEGATE_H_
+#ifndef DOT_WAYLAND_PROTOCOLS_WAYLAND_TOUCH_DELEGATE_H_
+#define DOT_WAYLAND_PROTOCOLS_WAYLAND_TOUCH_DELEGATE_H_
 
 #include <wayland-server-core.h>
 
 #include "clipboard/selection.h"
 #include "input/touch_delegate.h"
 
-namespace cutefish::wayland {
+namespace dot::wayland {
 
 class SerialTracker;
 
@@ -42,6 +42,6 @@ private:
     base::WeakPtr<clipboard::SelectionController> m_selection;
 };
 
-} // namespace cutefish::wayland
+} // namespace dot::wayland
 
-#endif // CUTEFISH_WAYLAND_PROTOCOLS_WAYLAND_TOUCH_DELEGATE_H_
+#endif // DOT_WAYLAND_PROTOCOLS_WAYLAND_TOUCH_DELEGATE_H_

@@ -316,11 +316,11 @@ TEST(DataControl, UsedSourceAndLateMimeAreProtocolErrors)
 
 TEST(DataControl, ClipboardServicePreservesBytesAfterSourceExitWithExtAndWlr)
 {
-    const char* helper = std::getenv("CUTEFISH_CLIPBOARD_TEST_HELPER");
+    const char* helper = std::getenv("DOT_CLIPBOARD_TEST_HELPER");
     if (!helper || !*helper)
-        GTEST_SKIP() << "Set CUTEFISH_CLIPBOARD_TEST_HELPER to the standalone clipboard helper";
+        GTEST_SKIP() << "Set DOT_CLIPBOARD_TEST_HELPER to the standalone clipboard helper";
     for (bool ext : {true, false}) {
-        cutefish::test::TemporaryDirectory runtime;
+        dot::test::TemporaryDirectory runtime;
         ASSERT_TRUE(runtime.isValid());
         chmod(runtime.path().c_str(), 0700);
         const char* runtimeVariable = std::getenv("XDG_RUNTIME_DIR");
@@ -352,7 +352,7 @@ TEST(DataControl, ClipboardServicePreservesBytesAfterSourceExitWithExtAndWlr)
             {"text/uri-list", "file:///not-opened\r\n"},
             {"application/x-empty", ""}};
         h.publish(a, bytes);
-        cutefish::base::Process child;
+        dot::base::Process child;
         std::vector<std::string> env;
         for (char** entry = environ; *entry; ++entry) {
             const std::string_view variable(*entry);
@@ -367,7 +367,7 @@ TEST(DataControl, ClipboardServicePreservesBytesAfterSourceExitWithExtAndWlr)
         EXPECT_TRUE(h.until(
             [&] {
                 auto source = h.seat.selection()->source();
-                return source && source->supports("application/x-cutefish-clipboard");
+                return source && source->supports("application/x-dot-clipboard");
             },
             10000))
             << child.standardError();
@@ -392,10 +392,10 @@ TEST(DataControl, ClipboardServicePreservesBytesAfterSourceExitWithExtAndWlr)
 
 TEST(DataControl, ClipboardServiceLeavesPasswordSelectionsWithOwner)
 {
-    const char* helper = std::getenv("CUTEFISH_CLIPBOARD_TEST_HELPER");
+    const char* helper = std::getenv("DOT_CLIPBOARD_TEST_HELPER");
     if (!helper || !*helper)
-        GTEST_SKIP() << "Set CUTEFISH_CLIPBOARD_TEST_HELPER to the standalone clipboard helper";
-    cutefish::test::TemporaryDirectory runtime;
+        GTEST_SKIP() << "Set DOT_CLIPBOARD_TEST_HELPER to the standalone clipboard helper";
+    dot::test::TemporaryDirectory runtime;
     ASSERT_TRUE(runtime.isValid());
     chmod(runtime.path().c_str(), 0700);
     const char* runtimeVariable = std::getenv("XDG_RUNTIME_DIR");
@@ -414,7 +414,7 @@ TEST(DataControl, ClipboardServiceLeavesPasswordSelectionsWithOwner)
     ASSERT_TRUE(h.server.addSocket("clipboard-secret-test"));
     auto& a = h.addClient();
     auto& b = h.addClient();
-    cutefish::base::Process child;
+    dot::base::Process child;
     std::vector<std::string> env;
     for (char** entry = environ; *entry; ++entry) {
         const std::string_view variable(*entry);
@@ -432,7 +432,7 @@ TEST(DataControl, ClipboardServiceLeavesPasswordSelectionsWithOwner)
     ASSERT_TRUE(h.until(
         [&] {
             auto source = h.seat.selection()->source();
-            return source && source->supports("application/x-cutefish-clipboard");
+            return source && source->supports("application/x-dot-clipboard");
         },
         10000))
         << child.standardError();
@@ -447,7 +447,7 @@ TEST(DataControl, ClipboardServiceLeavesPasswordSelectionsWithOwner)
     ASSERT_EQ(secretGeneration, h.seat.selection()->generation());
     auto source = h.seat.selection()->source();
     ASSERT_NE(nullptr, source);
-    EXPECT_FALSE(source->supports("application/x-cutefish-clipboard"));
+    EXPECT_FALSE(source->supports("application/x-dot-clipboard"));
     h.focus(b);
     ASSERT_NE(nullptr, b.selection);
     EXPECT_EQ("s3cr3t", h.receive(b, b.selection, "text/plain;charset=utf-8"));

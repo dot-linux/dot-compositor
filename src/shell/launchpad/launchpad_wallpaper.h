@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_LAUNCHPAD_LAUNCHPAD_WALLPAPER_H_
-#define CUTEFISH_SHELL_LAUNCHPAD_LAUNCHPAD_WALLPAPER_H_
+#ifndef DOT_SHELL_LAUNCHPAD_LAUNCHPAD_WALLPAPER_H_
+#define DOT_SHELL_LAUNCHPAD_LAUNCHPAD_WALLPAPER_H_
 
 #include <memory>
 #include <optional>
@@ -15,12 +15,12 @@
 #include "ui/geometry.h"
 #include "ui/image.h"
 
-namespace cutefish::ui {
+namespace dot::ui {
 class Bitmap;
 class Painter;
-} // namespace cutefish::ui
+} // namespace dot::ui
 
-namespace cutefish::shell {
+namespace dot::shell {
 
 class Wallpaper;
 
@@ -75,6 +75,6 @@ private:
     std::string m_pendingKey;
 };
 
-} // namespace cutefish::shell
+} // namespace dot::shell
 
-#endif // CUTEFISH_SHELL_LAUNCHPAD_LAUNCHPAD_WALLPAPER_H_
+#endif // DOT_SHELL_LAUNCHPAD_LAUNCHPAD_WALLPAPER_H_

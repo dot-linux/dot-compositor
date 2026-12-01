@@ -17,12 +17,12 @@
 #include "input/dbus_export.h"
 #include "input/xkb_tracker.h"
 
-namespace cutefish::accelerators {
+namespace dot::accelerators {
 
 namespace {
 
-constexpr auto kService = "org.cutefish.Shortcuts1";
-constexpr auto kPath = "/org/cutefish/Shortcuts1";
+constexpr auto kService = "org.dot.Shortcuts1";
+constexpr auto kPath = "/org/dot/Shortcuts1";
 
 constexpr size_t kMaxAcceleratorsAllowed = 5;
 
@@ -437,4 +437,4 @@ bool AcceleratorService::hasCustomAccelerators()
     return m_configuration->hasCustomAccelerators();
 }
 
-} // namespace cutefish::accelerators
+} // namespace dot::accelerators

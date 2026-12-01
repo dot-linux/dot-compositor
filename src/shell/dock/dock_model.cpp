@@ -18,9 +18,9 @@
 #include "shell/common/task_windows.h"
 #include "shell/common/text_match.h"
 
-using cutefish::i18n::tr;
+using dot::i18n::tr;
 
-namespace cutefish::shell {
+namespace dot::shell {
 
 namespace pinned_applications {
 
@@ -29,8 +29,8 @@ static constexpr const char *kKey = "Dock/Pinned";
 const std::vector<std::string> &defaults()
 {
     static const std::vector<std::string> list = {
-            "cutefish-filemanager", "cutefish-terminal",     "chromium",            "cutefish-settings",
-            "cutefish-calculator",  "cutefish-debinstaller", "cutefish-screenshot", "cutefish-videoplayer",
+            "dot-filemanager", "dot-terminal",     "chromium",            "dot-settings",
+            "dot-calculator",  "dot-debinstaller", "dot-screenshot", "dot-videoplayer",
     };
     return list;
 }
@@ -787,4 +787,4 @@ void DockModel::onActiveChanged(uint64_t window)
     }
 }
 
-} // namespace cutefish::shell
+} // namespace dot::shell

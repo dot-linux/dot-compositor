@@ -19,8 +19,8 @@
 #include "scene/node.h"
 #include "scene/scene.h"
 
-using namespace cutefish;
-using namespace cutefish::input;
+using namespace dot;
+using namespace dot::input;
 
 namespace {
 

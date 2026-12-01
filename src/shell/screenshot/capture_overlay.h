@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_SCREENSHOT_CAPTURE_OVERLAY_H_
-#define CUTEFISH_SHELL_SCREENSHOT_CAPTURE_OVERLAY_H_
+#ifndef DOT_SHELL_SCREENSHOT_CAPTURE_OVERLAY_H_
+#define DOT_SHELL_SCREENSHOT_CAPTURE_OVERLAY_H_
 
 #include <memory>
 #include <optional>
@@ -15,7 +15,7 @@
 #include "ui/geometry.h"
 #include "ui/view.h"
 
-namespace cutefish::shell {
+namespace dot::shell {
 
 class CaptureToolbar;
 class ScreenCapture;
@@ -79,6 +79,6 @@ private:
     bool m_glassDark = false;
 };
 
-} // namespace cutefish::shell
+} // namespace dot::shell
 
-#endif // CUTEFISH_SHELL_SCREENSHOT_CAPTURE_OVERLAY_H_
+#endif // DOT_SHELL_SCREENSHOT_CAPTURE_OVERLAY_H_

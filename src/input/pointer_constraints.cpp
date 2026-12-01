@@ -19,7 +19,7 @@
 #include "input/seat.h"
 #include "input/session_gate.h"
 
-namespace cutefish::input {
+namespace dot::input {
 
 namespace {
 
@@ -260,4 +260,4 @@ void PointerConstraints::onSurfaceDestroying(compositor::Surface *surface)
         activeChanged();
 }
 
-} // namespace cutefish::input
+} // namespace dot::input

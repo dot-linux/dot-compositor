@@ -2,14 +2,14 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_CONTROLCENTER_SESSION_SERVICES_H_
-#define CUTEFISH_SHELL_CONTROLCENTER_SESSION_SERVICES_H_
+#ifndef DOT_SHELL_CONTROLCENTER_SESSION_SERVICES_H_
+#define DOT_SHELL_CONTROLCENTER_SESSION_SERVICES_H_
 
 #include <memory>
 
 #include "shell/controlcenter/control_center_services.h"
 
-namespace cutefish::shell {
+namespace dot::shell {
 
 class NotificationSettings;
 class Shell;
@@ -19,6 +19,6 @@ class MenuBar;
 std::unique_ptr<ControlCenterServices> createSessionServices(Shell *shell, MenuBar &menuBar,
                                                              NotificationSettings *notifications);
 
-} // namespace cutefish::shell
+} // namespace dot::shell
 
-#endif // CUTEFISH_SHELL_CONTROLCENTER_SESSION_SERVICES_H_
+#endif // DOT_SHELL_CONTROLCENTER_SESSION_SERVICES_H_

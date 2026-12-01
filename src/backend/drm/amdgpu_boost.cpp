@@ -7,7 +7,7 @@
 #include <amdgpu_drm.h>
 #include <xf86drm.h>
 
-namespace cutefish::backend {
+namespace dot::backend {
 
 namespace {
 
@@ -140,4 +140,4 @@ void AmdgpuBoost::run()
     }
 }
 
-} // namespace cutefish::backend
+} // namespace dot::backend

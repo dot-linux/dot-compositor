@@ -2,38 +2,38 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_ACCELERATORS_ACCELERATOR_DELEGATE_H_
-#define CUTEFISH_ACCELERATORS_ACCELERATOR_DELEGATE_H_
+#ifndef DOT_ACCELERATORS_ACCELERATOR_DELEGATE_H_
+#define DOT_ACCELERATORS_ACCELERATOR_DELEGATE_H_
 
 #include <functional>
 
-namespace cutefish::accelerators {
+namespace dot::accelerators {
 
 class AcceleratorDelegate
 {
 public:
     virtual ~AcceleratorDelegate() = default;
 
-    // org.cutefish.Launchpad.toggle.
+    // org.dot.Launchpad.toggle.
     virtual void toggleAppList() = 0;
 
-    // org.cutefish.Screenshot.
+    // org.dot.Screenshot.
     virtual void takeScreenshot(bool toClipboard) = 0;
     virtual void takePartialScreenshot(bool toClipboard) = 0;
     virtual void startCaptureMode() = 0;
     virtual void stopScreenRecording() = 0;
 
-    // org.cutefish.ClipboardHistory.toggle.
+    // org.dot.ClipboardHistory.toggle.
     virtual void toggleClipboardHistory() = 0;
 
-    // org.cutefish.MenuBar: control the current MPRIS player.
+    // org.dot.MenuBar: control the current MPRIS player.
     virtual void mediaPlayPause() = 0;
     virtual void mediaPause() = 0;
     virtual void mediaPrevious() = 0;
     virtual void mediaNext() = 0;
     virtual void mediaStop() = 0;
 
-    // org.cutefish.Osd: changes the level and shows it.
+    // org.dot.Osd: changes the level and shows it.
     virtual void volumeDown() = 0;
     virtual void volumeUp() = 0;
     virtual void toggleMute() = 0;
@@ -71,6 +71,6 @@ public:
     void keyboardBrightnessUp() override;
 };
 
-} // namespace cutefish::accelerators
+} // namespace dot::accelerators
 
-#endif // CUTEFISH_ACCELERATORS_ACCELERATOR_DELEGATE_H_
+#endif // DOT_ACCELERATORS_ACCELERATOR_DELEGATE_H_

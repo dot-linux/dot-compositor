@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_COMMON_TASK_WINDOWS_H_
-#define CUTEFISH_SHELL_COMMON_TASK_WINDOWS_H_
+#ifndef DOT_SHELL_COMMON_TASK_WINDOWS_H_
+#define DOT_SHELL_COMMON_TASK_WINDOWS_H_
 
 #include <cstdint>
 #include <memory>
@@ -14,11 +14,11 @@
 #include "base/signal.h"
 #include "compositor/menu_model.h"
 
-namespace cutefish::ui {
+namespace dot::ui {
 class Bitmap;
-} // namespace cutefish::ui
+} // namespace dot::ui
 
-namespace cutefish::shell {
+namespace dot::shell {
 
 struct TaskWindow {
     uint64_t id = 0;
@@ -91,6 +91,6 @@ public:
     base::Signal<uint64_t> minimizeLanded;
 };
 
-} // namespace cutefish::shell
+} // namespace dot::shell
 
-#endif // CUTEFISH_SHELL_COMMON_TASK_WINDOWS_H_
+#endif // DOT_SHELL_COMMON_TASK_WINDOWS_H_

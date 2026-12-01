@@ -10,9 +10,9 @@
 #include "base/event_loop.h"
 #include "base/i18n.h"
 #include "core/main_loop.h"
-#include "cutefish/audio/audio_model.h"
-#include "cutefish/audio/audio_object.h"
-#include "cutefish/audio/backend.h"
+#include "dot/audio/audio_model.h"
+#include "dot/audio/audio_object.h"
+#include "dot/audio/backend.h"
 #include "shell/screenshot/capture_overlay.h"
 #include "shell/screenshot/capture_settings.h"
 #include "shell/screenshot/screen_capture.h"
@@ -29,12 +29,12 @@
 #include "ui/theme.h"
 #include "ui/window.h"
 
-using cutefish::i18n::tr;
-using cutefish::i18n::trc;
-using cutefish::i18n::trn;
-using cutefish::i18n::trNoop;
+using dot::i18n::tr;
+using dot::i18n::trc;
+using dot::i18n::trn;
+using dot::i18n::trNoop;
 
-namespace cutefish::shell {
+namespace dot::shell {
 
 static constexpr double kRadius = 18;
 static constexpr double kButtonWidth = 40;
@@ -761,4 +761,4 @@ void CaptureTooltip::apply()
     popup->setBackgroundBlur(region, int(std::lround(radius)), glass, bubble.path());
 }
 
-} // namespace cutefish::shell
+} // namespace dot::shell

@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_DOCK_DOCK_TOOLTIP_H_
-#define CUTEFISH_SHELL_DOCK_DOCK_TOOLTIP_H_
+#ifndef DOT_SHELL_DOCK_DOCK_TOOLTIP_H_
+#define DOT_SHELL_DOCK_DOCK_TOOLTIP_H_
 
 #include <memory>
 #include <string>
@@ -11,12 +11,12 @@
 #include "base/geometry.h"
 #include "ui/geometry.h"
 
-namespace cutefish::ui {
+namespace dot::ui {
 class Label;
 class Window;
-} // namespace cutefish::ui
+} // namespace dot::ui
 
-namespace cutefish::shell {
+namespace dot::shell {
 
 class DockWindow;
 class Shell;
@@ -50,6 +50,6 @@ private:
     std::string m_text;
 };
 
-} // namespace cutefish::shell
+} // namespace dot::shell
 
-#endif // CUTEFISH_SHELL_DOCK_DOCK_TOOLTIP_H_
+#endif // DOT_SHELL_DOCK_DOCK_TOOLTIP_H_

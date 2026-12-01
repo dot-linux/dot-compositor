@@ -10,7 +10,7 @@
 
 #include "base/strings.h"
 
-namespace cutefish::shell {
+namespace dot::shell {
 
 namespace dbus = base::dbus;
 
@@ -549,4 +549,4 @@ void GtkMenu::activate(int32_t id)
     proxy->second.send("Activate", name.substr(dot + 1), parameter, dbus::VariantMap());
 }
 
-} // namespace cutefish::shell
+} // namespace dot::shell

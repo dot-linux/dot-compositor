@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_WM_SHOW_DESKTOP_CONTROLLER_H_
-#define CUTEFISH_WM_SHOW_DESKTOP_CONTROLLER_H_
+#ifndef DOT_WM_SHOW_DESKTOP_CONTROLLER_H_
+#define DOT_WM_SHOW_DESKTOP_CONTROLLER_H_
 
 #include <vector>
 
@@ -13,7 +13,7 @@
 #include "wm/desks/desks_controller.h"
 #include "wm/window_observer.h"
 
-namespace cutefish::wm {
+namespace dot::wm {
 
 class Window;
 class WindowManager;
@@ -74,6 +74,6 @@ private:
     base::Subscription m_frameStarted;
 };
 
-} // namespace cutefish::wm
+} // namespace dot::wm
 
-#endif // CUTEFISH_WM_SHOW_DESKTOP_CONTROLLER_H_
+#endif // DOT_WM_SHOW_DESKTOP_CONTROLLER_H_

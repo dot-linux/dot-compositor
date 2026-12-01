@@ -20,7 +20,7 @@
 #include "wm/window_frame.h"
 #include "wm/window_manager.h"
 
-namespace cutefish::session {
+namespace dot::session {
 
 namespace {
 
@@ -29,8 +29,8 @@ const base::LogCategory &logs()
     return base::LogCategory::defaultCategory();
 }
 
-const std::string serviceName = "org.cutefish.WindowDebug1";
-const std::string objectPath = "/org/cutefish/WindowDebug1";
+const std::string serviceName = "org.dot.WindowDebug1";
+const std::string objectPath = "/org/dot/WindowDebug1";
 
 using base::json::Value;
 
@@ -293,4 +293,4 @@ bool WindowDebugService::Key(uint32_t code, bool pressed)
     return true;
 }
 
-} // namespace cutefish::session
+} // namespace dot::session

@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_SCREENSHOT_CAPTURE_NOTIFIER_H_
-#define CUTEFISH_SHELL_SCREENSHOT_CAPTURE_NOTIFIER_H_
+#ifndef DOT_SHELL_SCREENSHOT_CAPTURE_NOTIFIER_H_
+#define DOT_SHELL_SCREENSHOT_CAPTURE_NOTIFIER_H_
 
 #include <cstdint>
 #include <functional>
@@ -16,7 +16,7 @@
 #include "shell/common/pending_calls.h"
 #include "ui/bitmap.h"
 
-namespace cutefish::shell {
+namespace dot::shell {
 
 class CaptureNotifier
 {
@@ -54,6 +54,6 @@ private:
     PendingCalls m_calls;
 };
 
-} // namespace cutefish::shell
+} // namespace dot::shell
 
-#endif // CUTEFISH_SHELL_SCREENSHOT_CAPTURE_NOTIFIER_H_
+#endif // DOT_SHELL_SCREENSHOT_CAPTURE_NOTIFIER_H_

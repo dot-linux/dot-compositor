@@ -5,10 +5,10 @@
 // Modelled on chromium/src/ui/wm/core/transient_window_manager.*
 // (revision 7acd40ddefff49c9d36144999aafdbb674dbd07a).
 
-#ifndef CUTEFISH_WM_TRANSIENT_MANAGER_H_
-#define CUTEFISH_WM_TRANSIENT_MANAGER_H_
+#ifndef DOT_WM_TRANSIENT_MANAGER_H_
+#define DOT_WM_TRANSIENT_MANAGER_H_
 
-namespace cutefish::wm {
+namespace dot::wm {
 
 class Window;
 
@@ -29,6 +29,6 @@ private:
     static bool wouldCreateCycle(const Window *child, const Window *parent);
 };
 
-} // namespace cutefish::wm
+} // namespace dot::wm
 
-#endif // CUTEFISH_WM_TRANSIENT_MANAGER_H_
+#endif // DOT_WM_TRANSIENT_MANAGER_H_

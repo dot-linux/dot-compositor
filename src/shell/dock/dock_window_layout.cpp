@@ -19,7 +19,7 @@
 #include "wm/window.h"
 #include "wm/window_manager.h"
 
-namespace cutefish::shell {
+namespace dot::shell {
 
 namespace {
 
@@ -581,4 +581,4 @@ void DockWindow::handOffLanded()
     }
 }
 
-} // namespace cutefish::shell
+} // namespace dot::shell

@@ -7,18 +7,18 @@
 // chromium/src/ash/wm/window_util.cc (GetBlockingContainersForRoot).
 // Revision: 7acd40ddefff49c9d36144999aafdbb674dbd07a
 
-#ifndef CUTEFISH_INPUT_SESSION_GATE_H_
-#define CUTEFISH_INPUT_SESSION_GATE_H_
+#ifndef DOT_INPUT_SESSION_GATE_H_
+#define DOT_INPUT_SESSION_GATE_H_
 
-namespace cutefish::compositor {
+namespace dot::compositor {
 class Surface;
 }
 
-namespace cutefish::scene {
+namespace dot::scene {
 class Node;
 }
 
-namespace cutefish::input {
+namespace dot::input {
 
 class EventSink;
 
@@ -40,6 +40,6 @@ public:
     virtual bool allowsActivation() const = 0;
 };
 
-} // namespace cutefish::input
+} // namespace dot::input
 
-#endif // CUTEFISH_INPUT_SESSION_GATE_H_
+#endif // DOT_INPUT_SESSION_GATE_H_

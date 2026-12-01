@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_BACKEND_SESSION_LIBSEAT_SESSION_H_
-#define CUTEFISH_BACKEND_SESSION_LIBSEAT_SESSION_H_
+#ifndef DOT_BACKEND_SESSION_LIBSEAT_SESSION_H_
+#define DOT_BACKEND_SESSION_LIBSEAT_SESSION_H_
 
 
 #include <memory>
@@ -14,7 +14,7 @@
 
 struct libseat;
 
-namespace cutefish::backend {
+namespace dot::backend {
 
 class LibseatSession : public Session
 {
@@ -48,6 +48,6 @@ private:
     std::unordered_map<int, int> m_deviceFds;
 };
 
-} // namespace cutefish::backend
+} // namespace dot::backend
 
-#endif // CUTEFISH_BACKEND_SESSION_LIBSEAT_SESSION_H_
+#endif // DOT_BACKEND_SESSION_LIBSEAT_SESSION_H_

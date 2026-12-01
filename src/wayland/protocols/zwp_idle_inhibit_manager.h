@@ -9,7 +9,7 @@
 struct wl_display;
 struct wl_global;
 
-namespace cutefish::wayland {
+namespace dot::wayland {
 class IdleInhibition;
 wl_global *createIdleInhibitManagerGlobal(wl_display *display, IdleInhibition *inhibition);
-} // namespace cutefish::wayland
+} // namespace dot::wayland

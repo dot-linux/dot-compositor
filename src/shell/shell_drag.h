@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_SHELL_DRAG_H_
-#define CUTEFISH_SHELL_SHELL_DRAG_H_
+#ifndef DOT_SHELL_SHELL_DRAG_H_
+#define DOT_SHELL_SHELL_DRAG_H_
 
 #include <cstdint>
 #include <memory>
@@ -13,16 +13,16 @@
 #include "base/signal.h"
 #include "ui/drag.h"
 
-namespace cutefish::compositor {
+namespace dot::compositor {
 class Buffer;
 class Surface;
 }
 
-namespace cutefish::input {
+namespace dot::input {
 class DragOffer;
 }
 
-namespace cutefish::shell {
+namespace dot::shell {
 
 class Shell;
 class ShellWindow;
@@ -70,6 +70,6 @@ private:
     std::shared_ptr<bool> m_alive = std::make_shared<bool>(true);
 };
 
-} // namespace cutefish::shell
+} // namespace dot::shell
 
-#endif // CUTEFISH_SHELL_SHELL_DRAG_H_
+#endif // DOT_SHELL_SHELL_DRAG_H_

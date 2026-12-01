@@ -11,15 +11,15 @@
 #include <string>
 #include <vector>
 
-namespace cutefish::input {
+namespace dot::input {
 class InputManager;
 }
 
-namespace cutefish::wm {
+namespace dot::wm {
 class WindowManager;
 }
 
-namespace cutefish::session {
+namespace dot::session {
 
 class WindowDebugService
 {
@@ -76,4 +76,4 @@ private:
     bool m_registered = false;
 };
 
-} // namespace cutefish::session
+} // namespace dot::session

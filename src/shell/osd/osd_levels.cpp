@@ -4,13 +4,13 @@
 
 #include <memory>
 
-#include "cutefish/audio/audio_model.h"
-#include "cutefish/audio/audio_object.h"
-#include "cutefish/audio/backend.h"
+#include "dot/audio/audio_model.h"
+#include "dot/audio/audio_object.h"
+#include "dot/audio/backend.h"
 #include "shell/osd/osd.h"
 #include "shell/menubar/brightness.h"
 
-namespace cutefish::shell {
+namespace dot::shell {
 
 namespace {
 
@@ -88,4 +88,4 @@ std::unique_ptr<OsdLevels> createSessionOsdLevels(base::dbus::Connection *sessio
     return std::make_unique<SessionOsdLevels>(sessionBus);
 }
 
-} // namespace cutefish::shell
+} // namespace dot::shell

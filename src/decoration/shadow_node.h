@@ -6,8 +6,8 @@
 // Upstream: chromium/src/ui/compositor_extra/shadow.{h,cc}
 // Revision: 7acd40ddefff49c9d36144999aafdbb674dbd07a
 
-#ifndef CUTEFISH_DECORATION_SHADOW_NODE_H_
-#define CUTEFISH_DECORATION_SHADOW_NODE_H_
+#ifndef DOT_DECORATION_SHADOW_NODE_H_
+#define DOT_DECORATION_SHADOW_NODE_H_
 
 #include "base/geometry.h"
 #include "decoration/raster.h"
@@ -16,11 +16,11 @@
 #include "ui/path.h"
 #include "wm/window_shadow.h"
 
-namespace cutefish::wm {
+namespace dot::wm {
 class Window;
 }
 
-namespace cutefish::decoration {
+namespace dot::decoration {
 
 class Theme;
 
@@ -117,6 +117,6 @@ private:
     Theme *m_theme = nullptr;
 };
 
-} // namespace cutefish::decoration
+} // namespace dot::decoration
 
-#endif // CUTEFISH_DECORATION_SHADOW_NODE_H_
+#endif // DOT_DECORATION_SHADOW_NODE_H_

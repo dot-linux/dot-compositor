@@ -2,15 +2,15 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_MENUBAR_MENU_BAR_PANELS_H_
-#define CUTEFISH_SHELL_MENUBAR_MENU_BAR_PANELS_H_
+#ifndef DOT_SHELL_MENUBAR_MENU_BAR_PANELS_H_
+#define DOT_SHELL_MENUBAR_MENU_BAR_PANELS_H_
 
 #include <string>
 
 #include "base/geometry.h"
 #include "base/signal.h"
 
-namespace cutefish::shell {
+namespace dot::shell {
 
 class ShellWindow;
 
@@ -79,6 +79,6 @@ public:
     base::Signal<> changed;
 };
 
-} // namespace cutefish::shell
+} // namespace dot::shell
 
-#endif // CUTEFISH_SHELL_MENUBAR_MENU_BAR_PANELS_H_
+#endif // DOT_SHELL_MENUBAR_MENU_BAR_PANELS_H_

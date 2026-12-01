@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_WALLPAPER_WALLPAPER_H_
-#define CUTEFISH_SHELL_WALLPAPER_WALLPAPER_H_
+#ifndef DOT_SHELL_WALLPAPER_WALLPAPER_H_
+#define DOT_SHELL_WALLPAPER_WALLPAPER_H_
 
 #include <map>
 #include <memory>
@@ -19,24 +19,24 @@
 #include "ui/bitmap.h"
 #include "ui/geometry.h"
 
-namespace cutefish::appearance {
+namespace dot::appearance {
 class Appearance;
 }
 
-namespace cutefish::compositor {
+namespace dot::compositor {
 class CaptureSource;
 }
 
-namespace cutefish::scene {
+namespace dot::scene {
 class Node;
 class WallpaperNode;
 }
 
-namespace cutefish::wm {
+namespace dot::wm {
 class Window;
 }
 
-namespace cutefish::shell {
+namespace dot::shell {
 
 // A new picture replaces the old one only once it is decoded and, on the primary
 // output, judged for the bar, so the picture, the gradient and the bar's contents
@@ -115,6 +115,6 @@ private:
     base::Subscription m_themeChanged;
 };
 
-} // namespace cutefish::shell
+} // namespace dot::shell
 
-#endif // CUTEFISH_SHELL_WALLPAPER_WALLPAPER_H_
+#endif // DOT_SHELL_WALLPAPER_WALLPAPER_H_

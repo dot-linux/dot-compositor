@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_NOTIFICATION_NOTIFICATION_SETTINGS_H_
-#define CUTEFISH_SHELL_NOTIFICATION_NOTIFICATION_SETTINGS_H_
+#ifndef DOT_SHELL_NOTIFICATION_NOTIFICATION_SETTINGS_H_
+#define DOT_SHELL_NOTIFICATION_NOTIFICATION_SETTINGS_H_
 
 #include <map>
 #include <string>
@@ -12,7 +12,7 @@
 #include "base/signal.h"
 #include "base/thread_pool.h"
 
-namespace cutefish::shell {
+namespace dot::shell {
 
 class Applications;
 
@@ -73,6 +73,6 @@ private:
     base::Subscription m_applicationsChanged;
 };
 
-} // namespace cutefish::shell
+} // namespace dot::shell
 
-#endif // CUTEFISH_SHELL_NOTIFICATION_NOTIFICATION_SETTINGS_H_
+#endif // DOT_SHELL_NOTIFICATION_NOTIFICATION_SETTINGS_H_

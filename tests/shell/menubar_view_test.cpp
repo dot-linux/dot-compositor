@@ -50,7 +50,7 @@
 #include "wm/window_manager.h"
 #include "wm/window_visual_controller.h"
 
-using namespace cutefish;
+using namespace dot;
 namespace dbus = base::dbus;
 using Panel = shell::MenuBarPanels::Panel;
 
@@ -133,7 +133,7 @@ protected:
 
     void SetUp() override
     {
-        shell::setShellDataDirectoryForTesting(CUTEFISH_SOURCE_DIR "/data/shell");
+        shell::setShellDataDirectoryForTesting(DOT_SOURCE_DIR "/data/shell");
         scene.setSize(kOutput.size());
         manager.setOutputBounds(kOutput);
         input.setBounds(kOutput.size());

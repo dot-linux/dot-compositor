@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_COMMON_RUNNING_APPLICATIONS_H_
-#define CUTEFISH_SHELL_COMMON_RUNNING_APPLICATIONS_H_
+#ifndef DOT_SHELL_COMMON_RUNNING_APPLICATIONS_H_
+#define DOT_SHELL_COMMON_RUNNING_APPLICATIONS_H_
 
 #include <cstdint>
 #include <map>
@@ -14,18 +14,18 @@
 #include "base/signal.h"
 #include "shell/common/applications.h"
 
-namespace cutefish::shell {
+namespace dot::shell {
 
 class TaskManager;
 
-// Each owns org.cutefish.Application.<id> on the session bus while it runs;
-// /org/cutefish/Application holds its AppId and ShowsInDock.
+// Each owns org.dot.Application.<id> on the session bus while it runs;
+// /org/dot/Application holds its AppId and ShowsInDock.
 class RunningApplications
 {
 public:
-    static constexpr const char *kNamePrefix = "org.cutefish.Application.";
-    static constexpr const char *kPath = "/org/cutefish/Application";
-    static constexpr const char *kInterface = "org.cutefish.Application";
+    static constexpr const char *kNamePrefix = "org.dot.Application.";
+    static constexpr const char *kPath = "/org/dot/Application";
+    static constexpr const char *kInterface = "org.dot.Application";
 
     // `bus` may be null; `tasks` must outlive this.
     RunningApplications(base::dbus::Connection *bus, TaskManager &tasks);
@@ -71,6 +71,6 @@ private:
     std::vector<base::Subscription> m_subscriptions;
 };
 
-} // namespace cutefish::shell
+} // namespace dot::shell
 
-#endif // CUTEFISH_SHELL_COMMON_RUNNING_APPLICATIONS_H_
+#endif // DOT_SHELL_COMMON_RUNNING_APPLICATIONS_H_

@@ -10,8 +10,8 @@
 #include <unistd.h>
 
 #include "core/main_loop.h"
-#include "cutefish/accounts/account_picture.h"
-#include "cutefish/accounts/user_account.h"
+#include "dot/accounts/account_picture.h"
+#include "dot/accounts/user_account.h"
 #include "shell/shell.h"
 #include "shell/menubar/bar_item.h"
 #include "shell/menubar/menu_bar.h"
@@ -20,7 +20,7 @@
 #include "ui/painter.h"
 #include "ui/window.h"
 
-namespace cutefish::shell {
+namespace dot::shell {
 
 class AppMenusView::Entry final : public BarItem
 {
@@ -317,4 +317,4 @@ void AppMenusView::step(int step)
     }
 }
 
-} // namespace cutefish::shell
+} // namespace dot::shell

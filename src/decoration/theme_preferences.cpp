@@ -8,13 +8,13 @@
 #include "decoration/decoration_theme.h"
 #include <filesystem>
 
-namespace cutefish::decoration {
+namespace dot::decoration {
 
 ThemePreferences::ThemePreferences(Theme &theme)
     : m_theme(theme)
     , m_settings(preferencesFile("services"))
-    , m_appearance(base::dbus::Connection::session(core::mainLoop()), "org.cutefish.Services",
-                   "/org/cutefish/Services/Appearance", "org.cutefish.Services.Appearance")
+    , m_appearance(base::dbus::Connection::session(core::mainLoop()), "org.dot.Services",
+                   "/org/dot/Services/Appearance", "org.dot.Services.Appearance")
 {
     std::error_code error;
     std::filesystem::create_directories(std::filesystem::path(m_settings.path()).parent_path(),
@@ -118,4 +118,4 @@ void ThemePreferences::setDarkMode(bool dark)
     m_theme.setDarkMode(dark);
 }
 
-} // namespace cutefish::decoration
+} // namespace dot::decoration

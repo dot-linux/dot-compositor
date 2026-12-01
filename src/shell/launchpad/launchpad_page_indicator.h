@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_LAUNCHPAD_LAUNCHPAD_PAGE_INDICATOR_H_
-#define CUTEFISH_SHELL_LAUNCHPAD_LAUNCHPAD_PAGE_INDICATOR_H_
+#ifndef DOT_SHELL_LAUNCHPAD_LAUNCHPAD_PAGE_INDICATOR_H_
+#define DOT_SHELL_LAUNCHPAD_LAUNCHPAD_PAGE_INDICATOR_H_
 
 #include <functional>
 #include <vector>
@@ -11,7 +11,7 @@
 #include "shell/launchpad/launchpad_tween.h"
 #include "ui/view.h"
 
-namespace cutefish::shell {
+namespace dot::shell {
 
 class LaunchpadPageIndicator final : public ui::View
 {
@@ -47,6 +47,6 @@ private:
     LaunchpadTween m_colorTween;
 };
 
-} // namespace cutefish::shell
+} // namespace dot::shell
 
-#endif // CUTEFISH_SHELL_LAUNCHPAD_LAUNCHPAD_PAGE_INDICATOR_H_
+#endif // DOT_SHELL_LAUNCHPAD_LAUNCHPAD_PAGE_INDICATOR_H_

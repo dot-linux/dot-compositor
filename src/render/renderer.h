@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_RENDER_RENDERER_H_
-#define CUTEFISH_RENDER_RENDERER_H_
+#ifndef DOT_RENDER_RENDERER_H_
+#define DOT_RENDER_RENDERER_H_
 
 #include <algorithm>
 #include <cmath>
@@ -29,7 +29,7 @@
 #include "ui/bitmap.h"
 #include "ui/path.h"
 
-namespace cutefish::render {
+namespace dot::render {
 
 struct Color {
     float r = 0.0f;
@@ -437,6 +437,6 @@ private:
     uint64_t m_saved;
 };
 
-} // namespace cutefish::render
+} // namespace dot::render
 
-#endif // CUTEFISH_RENDER_RENDERER_H_
+#endif // DOT_RENDER_RENDERER_H_

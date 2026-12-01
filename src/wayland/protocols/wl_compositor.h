@@ -5,25 +5,25 @@
 // Upstream: chromium/src/components/exo/wayland/wl_compositor.h
 // Revision: 7acd40ddefff49c9d36144999aafdbb674dbd07a
 
-#ifndef CUTEFISH_WAYLAND_PROTOCOLS_WL_COMPOSITOR_H_
-#define CUTEFISH_WAYLAND_PROTOCOLS_WL_COMPOSITOR_H_
+#ifndef DOT_WAYLAND_PROTOCOLS_WL_COMPOSITOR_H_
+#define DOT_WAYLAND_PROTOCOLS_WL_COMPOSITOR_H_
 
 #include <wayland-server-core.h>
 #include <wayland-server-protocol.h>
 
 #include <cstdint>
 
-namespace cutefish::compositor {
+namespace dot::compositor {
 class Compositor;
 }
 
-namespace cutefish::wayland {
+namespace dot::wayland {
 
 // Version 4, for wl_surface.damage_buffer; wl_surface.offset of version 5 is not implemented.
 constexpr uint32_t kWlCompositorVersion = WL_SURFACE_DAMAGE_BUFFER_SINCE_VERSION;
 
 wl_global* createCompositorGlobal(wl_display* display, compositor::Compositor* compositor);
 
-} // namespace cutefish::wayland
+} // namespace dot::wayland
 
-#endif // CUTEFISH_WAYLAND_PROTOCOLS_WL_COMPOSITOR_H_
+#endif // DOT_WAYLAND_PROTOCOLS_WL_COMPOSITOR_H_

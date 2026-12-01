@@ -26,10 +26,10 @@
 #include "wm/window_manager.h"
 #include "wm/window_state.h"
 
-using cutefish::i18n::format;
-using cutefish::i18n::tr;
+using dot::i18n::format;
+using dot::i18n::tr;
 
-namespace cutefish::wm {
+namespace dot::wm {
 
 namespace {
 
@@ -1217,4 +1217,4 @@ void OverviewController::onWindowDeskChanged(Window *)
         rebuild(true);
 }
 
-} // namespace cutefish::wm
+} // namespace dot::wm

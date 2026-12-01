@@ -21,7 +21,7 @@
 #include "base/region.h"
 #include "ui/geometry_conversions.h"
 
-namespace cutefish::scene {
+namespace dot::scene {
 
 namespace {
 
@@ -242,4 +242,4 @@ OverlayPlan proposeOverlays(Node &root, const base::Size &outputSize, size_t max
     return plan;
 }
 
-} // namespace cutefish::scene
+} // namespace dot::scene

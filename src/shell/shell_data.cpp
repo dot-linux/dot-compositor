@@ -6,11 +6,11 @@
 
 #include <cmath>
 
-namespace cutefish::shell {
+namespace dot::shell {
 
 static std::string &dataDirectory()
 {
-    static std::string directory = CUTEFISH_SHELL_DATA_DIR;
+    static std::string directory = DOT_SHELL_DATA_DIR;
     return directory;
 }
 
@@ -35,7 +35,7 @@ static double colorComponent(double value)
     return std::round(value * 65535.0) / 65535.0;
 }
 
-render::GlassParams fishuiGlass()
+render::GlassParams dotuiGlass()
 {
     render::GlassParams glass;
     glass.enabled = true;
@@ -63,7 +63,7 @@ render::GlassParams fishuiGlass()
 
 render::GlassParams popupGlass(double red, double green, double blue, double alpha)
 {
-    render::GlassParams glass = fishuiGlass();
+    render::GlassParams glass = dotuiGlass();
     glass.blurSigma = glassFixed(6.0);
     glass.displacement = glassFixed(20.0);
     glass.chroma = glassFixed(0.03);
@@ -75,4 +75,4 @@ render::GlassParams popupGlass(double red, double green, double blue, double alp
     return glass;
 }
 
-} // namespace cutefish::shell
+} // namespace dot::shell

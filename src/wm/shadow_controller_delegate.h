@@ -6,12 +6,12 @@
 // Upstream: chromium/src/ui/wm/core/shadow_controller_delegate.h
 // Revision: 7acd40ddefff49c9d36144999aafdbb674dbd07a
 
-#ifndef CUTEFISH_WM_SHADOW_CONTROLLER_DELEGATE_H_
-#define CUTEFISH_WM_SHADOW_CONTROLLER_DELEGATE_H_
+#ifndef DOT_WM_SHADOW_CONTROLLER_DELEGATE_H_
+#define DOT_WM_SHADOW_CONTROLLER_DELEGATE_H_
 
 #include "wm/shadow_types.h"
 
-namespace cutefish::wm {
+namespace dot::wm {
 
 class Window;
 
@@ -27,6 +27,6 @@ public:
     virtual ShadowElevation elevationForWindow(const Window* window) = 0;
 };
 
-} // namespace cutefish::wm
+} // namespace dot::wm
 
-#endif // CUTEFISH_WM_SHADOW_CONTROLLER_DELEGATE_H_
+#endif // DOT_WM_SHADOW_CONTROLLER_DELEGATE_H_

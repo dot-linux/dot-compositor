@@ -33,9 +33,9 @@
 #include "wm/window.h"
 #include "wm/window_manager.h"
 
-using cutefish::i18n::tr;
+using dot::i18n::tr;
 
-namespace cutefish::shell {
+namespace dot::shell {
 
 namespace {
 
@@ -199,7 +199,7 @@ void DockWindow::callLaunchpad(base::dbus::Connection *bus, const char *method)
 {
     if (!bus)
         return;
-    bus->send(bus->newMethodCall("org.cutefish.Launchpad", "/Launchpad", "org.cutefish.Launchpad",
+    bus->send(bus->newMethodCall("org.dot.Launchpad", "/Launchpad", "org.dot.Launchpad",
                                  method));
 }
 
@@ -500,7 +500,7 @@ render::GlassParams DockWindow::glass() const
     if (render::opaqueBackdrop()) {
         const ui::Color background = ui::Theme::current().background;
         const double shade = dark ? 1.0 : kOpaqueLightShade;
-        render::GlassParams glass = fishuiGlass();
+        render::GlassParams glass = dotuiGlass();
         glass.ignoresOpaqueBackdrop = true;
         glass.blurSigma = glassFixed(kOpaqueBlurSigma);
         glass.displacement = 0;
@@ -517,7 +517,7 @@ render::GlassParams DockWindow::glass() const
     const auto blend = [amount](double clear, double middle, double tinted) {
         return glassBlend(amount, clear, middle, tinted);
     };
-    render::GlassParams glass = fishuiGlass();
+    render::GlassParams glass = dotuiGlass();
     // The glass blur kernel is 30 device pixels wide; a larger sigma truncates.
     glass.blurSigma = glassFixed(blend(0.6, 1.0, 8.0));
     glass.displacement = glassFixed(blend(36.0, 36.0, 0.0));
@@ -737,4 +737,4 @@ void DockWindow::retranslate()
 }
 
 
-} // namespace cutefish::shell
+} // namespace dot::shell

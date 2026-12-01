@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SWITCHER_SWITCHER_VIEW_H_
-#define CUTEFISH_SWITCHER_SWITCHER_VIEW_H_
+#ifndef DOT_SWITCHER_SWITCHER_VIEW_H_
+#define DOT_SWITCHER_SWITCHER_VIEW_H_
 
 #include <chrono>
 #include <cstdint>
@@ -21,33 +21,33 @@
 #include "ui/bitmap.h"
 #include "wm/window_cycle_controller.h"
 
-namespace cutefish::render {
+namespace dot::render {
 class Renderer;
 class Texture;
-} // namespace cutefish::render
+} // namespace dot::render
 
-namespace cutefish::toolkit {
+namespace dot::toolkit {
 class PanelTexture;
 }
 
-namespace cutefish::ui {
+namespace dot::ui {
 class EmbeddedWindow;
 }
 
-namespace cutefish::decoration {
+namespace dot::decoration {
 class ShadowNode;
 class Theme;
-} // namespace cutefish::decoration
+} // namespace dot::decoration
 
-namespace cutefish::scene {
+namespace dot::scene {
 class Node;
 }
 
-namespace cutefish::wm {
+namespace dot::wm {
 class WindowManager;
 }
 
-namespace cutefish::switcher {
+namespace dot::switcher {
 
 class SwitcherContent;
 
@@ -127,6 +127,6 @@ private:
     base::Subscription m_windowAdded;
 };
 
-} // namespace cutefish::switcher
+} // namespace dot::switcher
 
-#endif // CUTEFISH_SWITCHER_SWITCHER_VIEW_H_
+#endif // DOT_SWITCHER_SWITCHER_VIEW_H_

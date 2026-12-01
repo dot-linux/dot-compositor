@@ -16,23 +16,23 @@ struct wl_display;
 struct wl_global;
 struct wl_resource;
 
-namespace cutefish::compositor {
+namespace dot::compositor {
 class CaptureSource;
 }
 
-namespace cutefish::render {
+namespace dot::render {
 class Renderer;
 }
 
-namespace cutefish::scene {
+namespace dot::scene {
 class Node;
 }
 
-namespace cutefish::ui {
+namespace dot::ui {
 class Bitmap;
 }
 
-namespace cutefish::wayland {
+namespace dot::wayland {
 
 class ImageCaptureManager
 {
@@ -110,4 +110,4 @@ private:
     wl_global *m_copyGlobal = nullptr;
 };
 
-} // namespace cutefish::wayland
+} // namespace dot::wayland

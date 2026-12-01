@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_MENUBAR_WIRELESS_STATUS_H_
-#define CUTEFISH_SHELL_MENUBAR_WIRELESS_STATUS_H_
+#ifndef DOT_SHELL_MENUBAR_WIRELESS_STATUS_H_
+#define DOT_SHELL_MENUBAR_WIRELESS_STATUS_H_
 
 #include <memory>
 #include <string>
@@ -12,12 +12,12 @@
 #include "base/signal.h"
 #include "shell/menubar/menu_bar_panels.h"
 
-namespace cutefish::networkmanager {
+namespace dot::networkmanager {
 class Client;
 class Handler;
-} // namespace cutefish::networkmanager
+} // namespace dot::networkmanager
 
-namespace cutefish::shell {
+namespace dot::shell {
 
 class WirelessStatus
 {
@@ -46,6 +46,6 @@ private:
     std::vector<base::Subscription> m_subscriptions;
 };
 
-} // namespace cutefish::shell
+} // namespace dot::shell
 
-#endif // CUTEFISH_SHELL_MENUBAR_WIRELESS_STATUS_H_
+#endif // DOT_SHELL_MENUBAR_WIRELESS_STATUS_H_

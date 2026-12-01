@@ -22,7 +22,7 @@
 #include "scene/window_visual_node.h"
 #include "base/transform.h"
 
-namespace cutefish::scene {
+namespace dot::scene {
 
 namespace {
 
@@ -625,4 +625,4 @@ bool WindowAnimation::occludesViewport(const base::Rect &viewport) const
     return covers(*this);
 }
 
-} // namespace cutefish::scene
+} // namespace dot::scene

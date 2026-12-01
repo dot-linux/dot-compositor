@@ -19,9 +19,9 @@
 #include "display/display_configuration_controller.h"
 #include "ipc/display_dbus_types.h"
 
-namespace cutefish::display::ipc {
+namespace dot::display::ipc {
 
-// org.cutefish.DisplayConfig1 at /org/cutefish/DisplayConfig1.
+// org.dot.DisplayConfig1 at /org/dot/DisplayConfig1.
 class DisplayConfigService
 {
 public:
@@ -64,4 +64,4 @@ private:
     std::vector<base::Subscription> m_subscriptions;
 };
 
-} // namespace cutefish::display::ipc
+} // namespace dot::display::ipc

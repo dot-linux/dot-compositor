@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_COMMON_APPLICATIONS_H_
-#define CUTEFISH_SHELL_COMMON_APPLICATIONS_H_
+#ifndef DOT_SHELL_COMMON_APPLICATIONS_H_
+#define DOT_SHELL_COMMON_APPLICATIONS_H_
 
 #include <memory>
 #include <string>
@@ -13,12 +13,12 @@
 #include "base/file_watcher.h"
 #include "base/signal.h"
 
-namespace cutefish::base {
+namespace dot::base {
 class ApplicationRegistry;
 class Timer;
-} // namespace cutefish::base
+} // namespace dot::base
 
-namespace cutefish::shell {
+namespace dot::shell {
 
 using DesktopEntryPtr = std::shared_ptr<const base::DesktopEntry>;
 
@@ -67,6 +67,6 @@ private:
     std::unique_ptr<base::Timer> m_iconReloadTimer;
 };
 
-} // namespace cutefish::shell
+} // namespace dot::shell
 
-#endif // CUTEFISH_SHELL_COMMON_APPLICATIONS_H_
+#endif // DOT_SHELL_COMMON_APPLICATIONS_H_

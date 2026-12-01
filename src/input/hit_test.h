@@ -6,21 +6,21 @@
 //           (GetTargetSurfaceForLocatedEvent)
 // Revision: 7acd40ddefff49c9d36144999aafdbb674dbd07a
 
-#ifndef CUTEFISH_INPUT_HIT_TEST_H_
-#define CUTEFISH_INPUT_HIT_TEST_H_
+#ifndef DOT_INPUT_HIT_TEST_H_
+#define DOT_INPUT_HIT_TEST_H_
 
 #include "base/geometry.h"
 
-namespace cutefish::compositor {
+namespace dot::compositor {
 class Compositor;
 class Surface;
-} // namespace cutefish::compositor
+} // namespace dot::compositor
 
-namespace cutefish::scene {
+namespace dot::scene {
 class Node;
 }
 
-namespace cutefish::input {
+namespace dot::input {
 
 class SessionGate;
 
@@ -49,6 +49,6 @@ scene::Node *inputRootFor(compositor::Compositor *compositor, const SessionGate 
 // `location` is in output coordinates. Ignores input regions, so a grab can report points outside the surface.
 base::PointF locationInSurface(const compositor::Surface *surface, const base::PointF &location);
 
-} // namespace cutefish::input
+} // namespace dot::input
 
-#endif // CUTEFISH_INPUT_HIT_TEST_H_
+#endif // DOT_INPUT_HIT_TEST_H_

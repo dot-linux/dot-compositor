@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_SECRETS_SECRET_DIALOG_H_
-#define CUTEFISH_SHELL_SECRETS_SECRET_DIALOG_H_
+#ifndef DOT_SHELL_SECRETS_SECRET_DIALOG_H_
+#define DOT_SHELL_SECRETS_SECRET_DIALOG_H_
 
 #include <functional>
 #include <memory>
@@ -12,12 +12,12 @@
 
 #include "ui/view.h"
 
-namespace cutefish::ui {
+namespace dot::ui {
 class DialogButton;
 class Label;
-} // namespace cutefish::ui
+} // namespace dot::ui
 
-namespace cutefish::shell {
+namespace dot::shell {
 
 class Shell;
 class ShellWindow;
@@ -78,6 +78,6 @@ private:
     Frame *m_frame = nullptr;
 };
 
-} // namespace cutefish::shell
+} // namespace dot::shell
 
-#endif // CUTEFISH_SHELL_SECRETS_SECRET_DIALOG_H_
+#endif // DOT_SHELL_SECRETS_SECRET_DIALOG_H_

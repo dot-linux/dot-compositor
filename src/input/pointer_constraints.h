@@ -5,8 +5,8 @@
 // Upstream: chromium/src/components/exo/pointer.h (pointer constraints)
 // Revision: 7acd40ddefff49c9d36144999aafdbb674dbd07a
 
-#ifndef CUTEFISH_INPUT_POINTER_CONSTRAINTS_H_
-#define CUTEFISH_INPUT_POINTER_CONSTRAINTS_H_
+#ifndef DOT_INPUT_POINTER_CONSTRAINTS_H_
+#define DOT_INPUT_POINTER_CONSTRAINTS_H_
 
 #include <functional>
 #include <map>
@@ -18,7 +18,7 @@
 #include "base/region.h"
 #include "base/signal.h"
 
-namespace cutefish::input {
+namespace dot::input {
 
 class PointerConstraintDelegate;
 class Seat;
@@ -76,6 +76,6 @@ private:
     bool m_capturePermitted = true;
 };
 
-} // namespace cutefish::input
+} // namespace dot::input
 
-#endif // CUTEFISH_INPUT_POINTER_CONSTRAINTS_H_
+#endif // DOT_INPUT_POINTER_CONSTRAINTS_H_

@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_BACKEND_HEADLESS_BACKEND_H_
-#define CUTEFISH_BACKEND_HEADLESS_BACKEND_H_
+#ifndef DOT_BACKEND_HEADLESS_BACKEND_H_
+#define DOT_BACKEND_HEADLESS_BACKEND_H_
 
 #include <memory>
 #include <vector>
@@ -12,7 +12,7 @@
 #include "base/signal.h"
 #include "base/timer.h"
 
-namespace cutefish {
+namespace dot {
 
 namespace compositor {
 class Compositor;
@@ -48,6 +48,6 @@ private:
 };
 
 } // namespace backend
-} // namespace cutefish
+} // namespace dot
 
-#endif // CUTEFISH_BACKEND_HEADLESS_BACKEND_H_
+#endif // DOT_BACKEND_HEADLESS_BACKEND_H_

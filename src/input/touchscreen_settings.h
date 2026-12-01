@@ -12,11 +12,11 @@
 #include "base/settings.h"
 #include "base/signal.h"
 
-namespace cutefish::input {
+namespace dot::input {
 
 class DBusExport;
 
-// Exported as org.cutefish.Touchscreen1.
+// Exported as org.dot.Touchscreen1.
 class TouchscreenSettings
 {
 public:
@@ -53,4 +53,4 @@ private:
     std::unique_ptr<DBusExport> m_object;
 };
 
-} // namespace cutefish::input
+} // namespace dot::input

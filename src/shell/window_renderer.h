@@ -2,15 +2,15 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_WINDOW_RENDERER_H_
-#define CUTEFISH_SHELL_WINDOW_RENDERER_H_
+#ifndef DOT_SHELL_WINDOW_RENDERER_H_
+#define DOT_SHELL_WINDOW_RENDERER_H_
 
 #include <cstdint>
 #include <vector>
 
 #include "compositor/compositor.h"
 
-namespace cutefish::shell {
+namespace dot::shell {
 
 class ShellWindow;
 
@@ -42,6 +42,6 @@ private:
     uint64_t m_passCount = 0;
 };
 
-} // namespace cutefish::shell
+} // namespace dot::shell
 
-#endif // CUTEFISH_SHELL_WINDOW_RENDERER_H_
+#endif // DOT_SHELL_WINDOW_RENDERER_H_

@@ -2,27 +2,27 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_SECRETS_SECRET_PROMPTS_H_
-#define CUTEFISH_SHELL_SECRETS_SECRET_PROMPTS_H_
+#ifndef DOT_SHELL_SECRETS_SECRET_PROMPTS_H_
+#define DOT_SHELL_SECRETS_SECRET_PROMPTS_H_
 
 #include <memory>
 
 #include "base/signal.h"
 #include "shell/shell.h"
 
-namespace cutefish::base::dbus {
+namespace dot::base::dbus {
 class Connection;
 }
 
-namespace cutefish::bluez {
+namespace dot::bluez {
 class Manager;
 }
 
-namespace cutefish::networkmanager {
+namespace dot::networkmanager {
 class Client;
 }
 
-namespace cutefish::shell {
+namespace dot::shell {
 
 class BluetoothPairingDialog;
 class NetworkSecretAgent;
@@ -68,6 +68,6 @@ private:
     bool m_systemServices = false;
 };
 
-} // namespace cutefish::shell
+} // namespace dot::shell
 
-#endif // CUTEFISH_SHELL_SECRETS_SECRET_PROMPTS_H_
+#endif // DOT_SHELL_SECRETS_SECRET_PROMPTS_H_

@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_LAUNCHPAD_LAUNCHPAD_TWEEN_H_
-#define CUTEFISH_SHELL_LAUNCHPAD_LAUNCHPAD_TWEEN_H_
+#ifndef DOT_SHELL_LAUNCHPAD_LAUNCHPAD_TWEEN_H_
+#define DOT_SHELL_LAUNCHPAD_LAUNCHPAD_TWEEN_H_
 
 #include <chrono>
 #include <cmath>
@@ -13,7 +13,7 @@
 #include "ui/animation.h"
 #include "ui/frame_client.h"
 
-namespace cutefish::shell {
+namespace dot::shell {
 
 namespace easing {
 
@@ -216,6 +216,6 @@ private:
     bool m_running = false;
 };
 
-} // namespace cutefish::shell
+} // namespace dot::shell
 
-#endif // CUTEFISH_SHELL_LAUNCHPAD_LAUNCHPAD_TWEEN_H_
+#endif // DOT_SHELL_LAUNCHPAD_LAUNCHPAD_TWEEN_H_

@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_SECRETS_NETWORK_DIALOGS_H_
-#define CUTEFISH_SHELL_SECRETS_NETWORK_DIALOGS_H_
+#ifndef DOT_SHELL_SECRETS_NETWORK_DIALOGS_H_
+#define DOT_SHELL_SECRETS_NETWORK_DIALOGS_H_
 
 #include <string>
 #include <vector>
@@ -11,12 +11,12 @@
 #include "shell/secrets/network_secret_agent.h"
 #include "shell/secrets/secret_dialog.h"
 
-namespace cutefish::ui {
+namespace dot::ui {
 class CheckBox;
 class TextField;
-} // namespace cutefish::ui
+} // namespace dot::ui
 
-namespace cutefish::shell {
+namespace dot::shell {
 
 // Connect stays off until the field holds a valid WEP key or WPA passphrase.
 class WirelessPasswordDialog final : public SecretDialog
@@ -81,6 +81,6 @@ private:
     ui::CheckBox *m_show = nullptr;
 };
 
-} // namespace cutefish::shell
+} // namespace dot::shell
 
-#endif // CUTEFISH_SHELL_SECRETS_NETWORK_DIALOGS_H_
+#endif // DOT_SHELL_SECRETS_NETWORK_DIALOGS_H_

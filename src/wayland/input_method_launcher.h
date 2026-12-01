@@ -15,12 +15,12 @@
 #include "base/timer.h"
 #include "core/process_environment.h"
 
-namespace cutefish::base {
+namespace dot::base {
 class EventLoop;
 class Process;
-} // namespace cutefish::base
+} // namespace dot::base
 
-namespace cutefish::wayland {
+namespace dot::wayland {
 
 // Its connection is the only one allowed to act as the input method.
 class InputMethodLauncher
@@ -78,4 +78,4 @@ private:
     int m_failures = 0;
 };
 
-} // namespace cutefish::wayland
+} // namespace dot::wayland

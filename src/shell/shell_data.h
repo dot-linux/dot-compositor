@@ -2,27 +2,27 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_SHELL_DATA_H_
-#define CUTEFISH_SHELL_SHELL_DATA_H_
+#ifndef DOT_SHELL_SHELL_DATA_H_
+#define DOT_SHELL_SHELL_DATA_H_
 
 #include <string>
 #include <string_view>
 
 #include "render/glass.h"
 
-namespace cutefish::shell {
+namespace dot::shell {
 
 std::string shellDataFile(std::string_view name);
 void setShellDataDirectoryForTesting(std::string directory);
 
-// Every value goes through wl_fixed, as cutefish_surface_blur_v1 requests carry
+// Every value goes through wl_fixed, as dot_surface_blur_v1 requests carry
 // it.
 float glassFixed(double value);
 
-render::GlassParams fishuiGlass();
+render::GlassParams dotuiGlass();
 // `tint` is premultiplied, from rgba components rounded to 16 bits each.
 render::GlassParams popupGlass(double red, double green, double blue, double alpha);
 
-} // namespace cutefish::shell
+} // namespace dot::shell
 
-#endif // CUTEFISH_SHELL_SHELL_DATA_H_
+#endif // DOT_SHELL_SHELL_DATA_H_

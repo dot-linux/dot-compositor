@@ -6,8 +6,8 @@
 // Upstream: chromium/src/ash/shelf/shelf_layout_manager.{h,cc}
 // Revision: 7acd40ddefff49c9d36144999aafdbb674dbd07a
 
-#ifndef CUTEFISH_WM_DOCK_LAYOUT_MANAGER_H_
-#define CUTEFISH_WM_DOCK_LAYOUT_MANAGER_H_
+#ifndef DOT_WM_DOCK_LAYOUT_MANAGER_H_
+#define DOT_WM_DOCK_LAYOUT_MANAGER_H_
 
 #include <map>
 #include <memory>
@@ -21,7 +21,7 @@
 #include "wm/types.h"
 #include "wm/window_observer.h"
 
-namespace cutefish::wm {
+namespace dot::wm {
 
 class Window;
 class WindowManager;
@@ -84,8 +84,8 @@ public:
     void onWindowTransientParentChanged(Window *window, Window *oldParent) override;
 
 private:
-    void onWindowAdded(cutefish::wm::Window *window);
-    void onWindowRemoved(cutefish::wm::Window *window);
+    void onWindowAdded(dot::wm::Window *window);
+    void onWindowRemoved(dot::wm::Window *window);
     void onPointerMoved(const base::PointF &location);
 
 private:
@@ -137,6 +137,6 @@ private:
     std::vector<base::Subscription> m_managerSignals;
 };
 
-} // namespace cutefish::wm
+} // namespace dot::wm
 
-#endif // CUTEFISH_WM_DOCK_LAYOUT_MANAGER_H_
+#endif // DOT_WM_DOCK_LAYOUT_MANAGER_H_

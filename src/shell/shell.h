@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_SHELL_H_
-#define CUTEFISH_SHELL_SHELL_H_
+#ifndef DOT_SHELL_SHELL_H_
+#define DOT_SHELL_SHELL_H_
 
 #include <functional>
 #include <memory>
@@ -14,35 +14,35 @@
 #include "base/signal.h"
 #include "base/timer.h"
 
-namespace cutefish::base::dbus {
+namespace dot::base::dbus {
 class Connection;
 }
 
-namespace cutefish::compositor {
+namespace dot::compositor {
 class Compositor;
 }
 
-namespace cutefish::decoration {
+namespace dot::decoration {
 class Theme;
 }
 
-namespace cutefish::display {
+namespace dot::display {
 class DisplayManager;
 }
 
-namespace cutefish::input {
+namespace dot::input {
 class Seat;
 }
 
-namespace cutefish::wayland {
+namespace dot::wayland {
 class InputMethodRelay;
 }
 
-namespace cutefish::wm {
+namespace dot::wm {
 class WindowManager;
 }
 
-namespace cutefish::shell {
+namespace dot::shell {
 
 class ApplicationBadges;
 class ApplicationLauncher;
@@ -171,6 +171,6 @@ private:
     std::vector<std::unique_ptr<Component>> m_components;
 };
 
-} // namespace cutefish::shell
+} // namespace dot::shell
 
-#endif // CUTEFISH_SHELL_SHELL_H_
+#endif // DOT_SHELL_SHELL_H_

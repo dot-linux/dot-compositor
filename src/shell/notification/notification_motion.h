@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_NOTIFICATION_NOTIFICATION_MOTION_H_
-#define CUTEFISH_SHELL_NOTIFICATION_NOTIFICATION_MOTION_H_
+#ifndef DOT_SHELL_NOTIFICATION_NOTIFICATION_MOTION_H_
+#define DOT_SHELL_NOTIFICATION_NOTIFICATION_MOTION_H_
 
 #include <chrono>
 #include <cstdint>
@@ -11,7 +11,7 @@
 
 #include "ui/frame_client.h"
 
-namespace cutefish::shell {
+namespace dot::shell {
 
 inline constexpr std::chrono::milliseconds kMotionDuration {380};
 double motionEasing(double progress);
@@ -47,6 +47,6 @@ private:
     uint64_t m_startNs = 0;
 };
 
-} // namespace cutefish::shell
+} // namespace dot::shell
 
-#endif // CUTEFISH_SHELL_NOTIFICATION_NOTIFICATION_MOTION_H_
+#endif // DOT_SHELL_NOTIFICATION_NOTIFICATION_MOTION_H_

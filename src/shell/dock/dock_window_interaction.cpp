@@ -29,9 +29,9 @@
 #include "ui/menu.h"
 #include "ui/theme.h"
 
-using cutefish::i18n::tr;
+using dot::i18n::tr;
 
-namespace cutefish::shell {
+namespace dot::shell {
 
 namespace {
 
@@ -810,4 +810,4 @@ void DockWindow::updateDropGap()
     m_drop.hasLastAlong = false;
 }
 
-} // namespace cutefish::shell
+} // namespace dot::shell

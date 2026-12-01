@@ -33,7 +33,7 @@ display::LogicalDisplay logicalDisplay(const char *name, base::Rect bounds, bool
 {
     return {displayId(name),
             {displayId(name)},
-            "Cutefish-" + std::string(name),
+            "Dot-" + std::string(name),
             bounds,
             bounds.adjusted(0, 24, 0, 0),
             {},
@@ -180,7 +180,7 @@ TEST_F(MultiDisplayShellSurfaceTest, LeavingFullscreenOnAnotherOutputRestoresThe
     const base::Rect normal = shell->window()->bounds();
     ASSERT_TRUE(kPrimary.contains(normal));
 
-    shell->setFullscreenOutput("Cutefish-b");
+    shell->setFullscreenOutput("Dot-b");
     shell->setFullscreen(true);
     EXPECT_EQ(kSecondary, shell->window()->bounds());
     shell->setFullscreen(false);
@@ -193,7 +193,7 @@ TEST_F(MultiDisplayShellSurfaceTest, FullscreenWithoutAnOutputStaysOnTheWindowsO
     ShellSurface *shell = mapApp("video", base::Size(400, 300));
     ASSERT_TRUE(kPrimary.contains(shell->window()->bounds()));
 
-    shell->setFullscreenOutput("Cutefish-b");
+    shell->setFullscreenOutput("Dot-b");
     shell->setFullscreen(true);
     EXPECT_EQ(kSecondary, shell->window()->bounds());
     shell->setFullscreen(false);

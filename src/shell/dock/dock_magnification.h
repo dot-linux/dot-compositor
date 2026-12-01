@@ -2,10 +2,10 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_DOCK_DOCK_MAGNIFICATION_H_
-#define CUTEFISH_SHELL_DOCK_DOCK_MAGNIFICATION_H_
+#ifndef DOT_SHELL_DOCK_DOCK_MAGNIFICATION_H_
+#define DOT_SHELL_DOCK_DOCK_MAGNIFICATION_H_
 
-namespace cutefish::shell {
+namespace dot::shell {
 
 class DockMagnification
 {
@@ -70,6 +70,6 @@ private:
     double m_lastMs = -1;
 };
 
-} // namespace cutefish::shell
+} // namespace dot::shell
 
-#endif // CUTEFISH_SHELL_DOCK_DOCK_MAGNIFICATION_H_
+#endif // DOT_SHELL_DOCK_DOCK_MAGNIFICATION_H_

@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_MENUBAR_STATUS_NOTIFIER_WATCHER_H_
-#define CUTEFISH_SHELL_MENUBAR_STATUS_NOTIFIER_WATCHER_H_
+#ifndef DOT_SHELL_MENUBAR_STATUS_NOTIFIER_WATCHER_H_
+#define DOT_SHELL_MENUBAR_STATUS_NOTIFIER_WATCHER_H_
 
 #include <map>
 #include <memory>
@@ -14,7 +14,7 @@
 #include "base/dbus.h"
 #include "base/signal.h"
 
-namespace cutefish::shell {
+namespace dot::shell {
 
 class StatusNotifierWatcher
 {
@@ -54,6 +54,6 @@ private:
     std::set<std::string> m_known;
 };
 
-} // namespace cutefish::shell
+} // namespace dot::shell
 
-#endif // CUTEFISH_SHELL_MENUBAR_STATUS_NOTIFIER_WATCHER_H_
+#endif // DOT_SHELL_MENUBAR_STATUS_NOTIFIER_WATCHER_H_

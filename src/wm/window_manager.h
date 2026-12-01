@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_WM_WINDOW_MANAGER_H_
-#define CUTEFISH_WM_WINDOW_MANAGER_H_
+#ifndef DOT_WM_WINDOW_MANAGER_H_
+#define DOT_WM_WINDOW_MANAGER_H_
 
 #include <chrono>
 #include <cstdint>
@@ -31,25 +31,25 @@
 #include "wm/window_modality_controller.h"
 #include "wm/work_area.h"
 
-namespace cutefish::compositor {
+namespace dot::compositor {
 class Compositor;
 class Surface;
-} // namespace cutefish::compositor
+} // namespace dot::compositor
 
-namespace cutefish::input {
+namespace dot::input {
 class Seat;
 class SessionGate;
-} // namespace cutefish::input
+} // namespace dot::input
 
-namespace cutefish::display {
+namespace dot::display {
 class DisplayManager;
 }
 
-namespace cutefish::scene {
+namespace dot::scene {
 class Node;
 }
 
-namespace cutefish::wm {
+namespace dot::wm {
 
 class DesksController;
 class MruWindowTracker;
@@ -440,6 +440,6 @@ private:
     base::WeakPtrFactory<WindowManager> m_weakFactory {this};
 };
 
-} // namespace cutefish::wm
+} // namespace dot::wm
 
-#endif // CUTEFISH_WM_WINDOW_MANAGER_H_
+#endif // DOT_WM_WINDOW_MANAGER_H_

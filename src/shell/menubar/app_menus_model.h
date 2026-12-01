@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_MENUBAR_APP_MENUS_MODEL_H_
-#define CUTEFISH_SHELL_MENUBAR_APP_MENUS_MODEL_H_
+#ifndef DOT_SHELL_MENUBAR_APP_MENUS_MODEL_H_
+#define DOT_SHELL_MENUBAR_APP_MENUS_MODEL_H_
 
 #include <cstddef>
 #include <cstdint>
@@ -16,15 +16,15 @@
 #include "base/signal.h"
 #include "base/timer.h"
 
-namespace cutefish::ui {
+namespace dot::ui {
 class Menu;
 }
 
-namespace cutefish::compositor {
+namespace dot::compositor {
 class MenuModel;
 }
 
-namespace cutefish::shell {
+namespace dot::shell {
 
 class ApplicationMenu;
 class AppMenuRegistrar;
@@ -112,6 +112,6 @@ private:
     std::vector<base::Subscription> m_subscriptions;
 };
 
-} // namespace cutefish::shell
+} // namespace dot::shell
 
-#endif // CUTEFISH_SHELL_MENUBAR_APP_MENUS_MODEL_H_
+#endif // DOT_SHELL_MENUBAR_APP_MENUS_MODEL_H_

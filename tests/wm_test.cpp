@@ -45,8 +45,8 @@
 #include "wm/window_state.h"
 #include "wm/wm_event.h"
 
-using namespace cutefish;
-using namespace cutefish::wm;
+using namespace dot;
+using namespace dot::wm;
 
 namespace {
 

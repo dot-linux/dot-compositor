@@ -5,8 +5,8 @@
 // Upstream: chromium/src/ash/wm/desks/desks_restore_util.h
 // Revision: 8abbac30b9cf2fe976422c58c000c94685648b65
 
-#ifndef CUTEFISH_WM_DESKS_DESK_PREFERENCES_H_
-#define CUTEFISH_WM_DESKS_DESK_PREFERENCES_H_
+#ifndef DOT_WM_DESKS_DESK_PREFERENCES_H_
+#define DOT_WM_DESKS_DESK_PREFERENCES_H_
 
 #include <string>
 
@@ -14,7 +14,7 @@
 
 #include "wm/desks/desks_controller.h"
 
-namespace cutefish::wm {
+namespace dot::wm {
 
 class DeskPreferences : public DesksObserver
 {
@@ -40,6 +40,6 @@ private:
     bool m_restoring = false;
 };
 
-} // namespace cutefish::wm
+} // namespace dot::wm
 
-#endif // CUTEFISH_WM_DESKS_DESK_PREFERENCES_H_
+#endif // DOT_WM_DESKS_DESK_PREFERENCES_H_

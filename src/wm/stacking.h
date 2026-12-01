@@ -2,12 +2,12 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_WM_STACKING_H_
-#define CUTEFISH_WM_STACKING_H_
+#ifndef DOT_WM_STACKING_H_
+#define DOT_WM_STACKING_H_
 
 #include "wm/types.h"
 
-namespace cutefish::wm {
+namespace dot::wm {
 
 class Window;
 
@@ -31,6 +31,6 @@ enum class StackingLayer {
 StackingLayer layerFor(WindowRole role, PanelBehavior behavior);
 StackingLayer layerFor(const Window *window);
 
-} // namespace cutefish::wm
+} // namespace dot::wm
 
-#endif // CUTEFISH_WM_STACKING_H_
+#endif // DOT_WM_STACKING_H_

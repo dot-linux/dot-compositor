@@ -5,14 +5,14 @@
 // Upstream: chromium/src/components/exo/seat_observer.h
 // Revision: 7acd40ddefff49c9d36144999aafdbb674dbd07a
 
-#ifndef CUTEFISH_INPUT_SEAT_OBSERVER_H_
-#define CUTEFISH_INPUT_SEAT_OBSERVER_H_
+#ifndef DOT_INPUT_SEAT_OBSERVER_H_
+#define DOT_INPUT_SEAT_OBSERVER_H_
 
-namespace cutefish::compositor {
+namespace dot::compositor {
 class Surface;
 }
 
-namespace cutefish::input {
+namespace dot::input {
 
 class SeatObserver
 {
@@ -38,6 +38,6 @@ public:
     virtual void onCapabilitiesChanged() {}
 };
 
-} // namespace cutefish::input
+} // namespace dot::input
 
-#endif // CUTEFISH_INPUT_SEAT_OBSERVER_H_
+#endif // DOT_INPUT_SEAT_OBSERVER_H_

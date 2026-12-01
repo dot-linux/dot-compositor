@@ -2,19 +2,19 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_CONTROLCENTER_CONTROL_CENTER_VIEW_H_
-#define CUTEFISH_SHELL_CONTROLCENTER_CONTROL_CENTER_VIEW_H_
+#ifndef DOT_SHELL_CONTROLCENTER_CONTROL_CENTER_VIEW_H_
+#define DOT_SHELL_CONTROLCENTER_CONTROL_CENTER_VIEW_H_
 
 #include <functional>
 #include <memory>
 
 #include "ui/view.h"
 
-namespace cutefish::ui {
+namespace dot::ui {
 class Animation;
-} // namespace cutefish::ui
+} // namespace dot::ui
 
-namespace cutefish::shell {
+namespace dot::shell {
 
 class CardItem;
 class ControlCenterServices;
@@ -111,6 +111,6 @@ private:
     double m_target = 0;
 };
 
-} // namespace cutefish::shell
+} // namespace dot::shell
 
-#endif // CUTEFISH_SHELL_CONTROLCENTER_CONTROL_CENTER_VIEW_H_
+#endif // DOT_SHELL_CONTROLCENTER_CONTROL_CENTER_VIEW_H_

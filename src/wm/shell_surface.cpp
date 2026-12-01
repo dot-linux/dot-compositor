@@ -29,7 +29,7 @@
 #include "wm/window_state.h"
 #include "wm/wm_event.h"
 
-namespace cutefish::wm {
+namespace dot::wm {
 
 namespace {
 
@@ -892,4 +892,4 @@ void ShellSurface::resetConfigureState()
     stopAwaitingContent();
 }
 
-} // namespace cutefish::wm
+} // namespace dot::wm

@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_SHELL_HOST_H_
-#define CUTEFISH_SHELL_SHELL_HOST_H_
+#ifndef DOT_SHELL_SHELL_HOST_H_
+#define DOT_SHELL_SHELL_HOST_H_
 
 #include <map>
 #include <memory>
@@ -11,11 +11,11 @@
 
 #include "ui/embedded_host.h"
 
-namespace cutefish::wayland {
+namespace dot::wayland {
 class InputMethodRelay;
 }
 
-namespace cutefish::shell {
+namespace dot::shell {
 
 class Shell;
 class ShellDrag;
@@ -58,6 +58,6 @@ private:
     std::shared_ptr<bool> m_alive = std::make_shared<bool>(true);
 };
 
-} // namespace cutefish::shell
+} // namespace dot::shell
 
-#endif // CUTEFISH_SHELL_SHELL_HOST_H_
+#endif // DOT_SHELL_SHELL_HOST_H_

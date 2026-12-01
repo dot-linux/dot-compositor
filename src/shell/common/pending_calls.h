@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_COMMON_PENDING_CALLS_H_
-#define CUTEFISH_SHELL_COMMON_PENDING_CALLS_H_
+#ifndef DOT_SHELL_COMMON_PENDING_CALLS_H_
+#define DOT_SHELL_COMMON_PENDING_CALLS_H_
 
 #include <functional>
 #include <list>
@@ -11,7 +11,7 @@
 
 #include "base/dbus.h"
 
-namespace cutefish::shell {
+namespace dot::shell {
 
 // Pending replies are dropped with the owner, so none reaches a destroyed
 // object.
@@ -49,6 +49,6 @@ private:
     std::list<Call> m_calls;
 };
 
-} // namespace cutefish::shell
+} // namespace dot::shell
 
-#endif // CUTEFISH_SHELL_COMMON_PENDING_CALLS_H_
+#endif // DOT_SHELL_COMMON_PENDING_CALLS_H_

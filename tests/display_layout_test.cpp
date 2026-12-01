@@ -9,8 +9,8 @@
 
 #include "display/display_layout.h"
 
-using namespace cutefish::display;
-namespace base = cutefish::base;
+using namespace dot::display;
+namespace base = dot::base;
 
 namespace {
 

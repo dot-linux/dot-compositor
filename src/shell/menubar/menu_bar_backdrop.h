@@ -2,14 +2,14 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_MENUBAR_MENU_BAR_BACKDROP_H_
-#define CUTEFISH_SHELL_MENUBAR_MENU_BAR_BACKDROP_H_
+#ifndef DOT_SHELL_MENUBAR_MENU_BAR_BACKDROP_H_
+#define DOT_SHELL_MENUBAR_MENU_BAR_BACKDROP_H_
 
 #include "base/signal.h"
 #include "shell/wallpaper/bar_backdrop.h"
 #include "ui/geometry.h"
 
-namespace cutefish::shell {
+namespace dot::shell {
 
 class Wallpaper;
 
@@ -50,6 +50,6 @@ private:
     Style m_style;
 };
 
-} // namespace cutefish::shell
+} // namespace dot::shell
 
-#endif // CUTEFISH_SHELL_MENUBAR_MENU_BAR_BACKDROP_H_
+#endif // DOT_SHELL_MENUBAR_MENU_BAR_BACKDROP_H_

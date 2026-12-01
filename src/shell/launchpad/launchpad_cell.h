@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_LAUNCHPAD_LAUNCHPAD_CELL_H_
-#define CUTEFISH_SHELL_LAUNCHPAD_LAUNCHPAD_CELL_H_
+#ifndef DOT_SHELL_LAUNCHPAD_LAUNCHPAD_CELL_H_
+#define DOT_SHELL_LAUNCHPAD_LAUNCHPAD_CELL_H_
 
 #include <chrono>
 #include <cstdint>
@@ -15,12 +15,12 @@
 #include "ui/bitmap.h"
 #include "ui/view.h"
 
-namespace cutefish::ui {
+namespace dot::ui {
 class Label;
 class ThemeIcon;
-} // namespace cutefish::ui
+} // namespace dot::ui
 
-namespace cutefish::shell {
+namespace dot::shell {
 
 class CountBadge;
 class LaunchpadView;
@@ -114,6 +114,6 @@ private:
     size_t m_childCount = 0;
 };
 
-} // namespace cutefish::shell
+} // namespace dot::shell
 
-#endif // CUTEFISH_SHELL_LAUNCHPAD_LAUNCHPAD_CELL_H_
+#endif // DOT_SHELL_LAUNCHPAD_LAUNCHPAD_CELL_H_

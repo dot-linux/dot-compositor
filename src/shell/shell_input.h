@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_SHELL_INPUT_H_
-#define CUTEFISH_SHELL_SHELL_INPUT_H_
+#ifndef DOT_SHELL_SHELL_INPUT_H_
+#define DOT_SHELL_SHELL_INPUT_H_
 
 #include <cstdint>
 #include <map>
@@ -15,17 +15,17 @@
 #include "base/timer.h"
 #include "ui/event.h"
 
-namespace cutefish::compositor {
+namespace dot::compositor {
 class Surface;
 }
 
-namespace cutefish::input {
+namespace dot::input {
 class Keyboard;
 class Pointer;
 class Touch;
-} // namespace cutefish::input
+} // namespace dot::input
 
-namespace cutefish::shell {
+namespace dot::shell {
 
 class Shell;
 class ShellWindow;
@@ -81,6 +81,6 @@ private:
     std::chrono::milliseconds m_repeatInterval {40};
 };
 
-} // namespace cutefish::shell
+} // namespace dot::shell
 
-#endif // CUTEFISH_SHELL_SHELL_INPUT_H_
+#endif // DOT_SHELL_SHELL_INPUT_H_

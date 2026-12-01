@@ -12,8 +12,8 @@
 #include "base/geometry.h"
 #include "wm/overview/overview_layout.h"
 
-using namespace cutefish;
-using namespace cutefish::wm::overview;
+using namespace dot;
+using namespace dot::wm::overview;
 
 namespace {
 

@@ -2,14 +2,14 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_WAYLAND_PROTOCOLS_XDG_FOREIGN_H_
-#define CUTEFISH_WAYLAND_PROTOCOLS_XDG_FOREIGN_H_
+#ifndef DOT_WAYLAND_PROTOCOLS_XDG_FOREIGN_H_
+#define DOT_WAYLAND_PROTOCOLS_XDG_FOREIGN_H_
 
 #include <wayland-server-core.h>
 
 #include <cstdint>
 
-namespace cutefish::wayland {
+namespace dot::wayland {
 
 constexpr uint32_t kXdgExporterV2Version = 1;
 constexpr uint32_t kXdgImporterV2Version = 1;
@@ -17,6 +17,6 @@ constexpr uint32_t kXdgImporterV2Version = 1;
 wl_global *createXdgExporterV2Global(wl_display *display);
 wl_global *createXdgImporterV2Global(wl_display *display);
 
-} // namespace cutefish::wayland
+} // namespace dot::wayland
 
-#endif // CUTEFISH_WAYLAND_PROTOCOLS_XDG_FOREIGN_H_
+#endif // DOT_WAYLAND_PROTOCOLS_XDG_FOREIGN_H_

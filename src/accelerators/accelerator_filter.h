@@ -6,8 +6,8 @@
 //           chromium/src/ash/accelerators/pre_target_accelerator_handler.h
 // Revision: 8abbac30b9cf2fe976422c58c000c94685648b65
 
-#ifndef CUTEFISH_ACCELERATORS_ACCELERATOR_FILTER_H_
-#define CUTEFISH_ACCELERATORS_ACCELERATOR_FILTER_H_
+#ifndef DOT_ACCELERATORS_ACCELERATOR_FILTER_H_
+#define DOT_ACCELERATORS_ACCELERATOR_FILTER_H_
 
 #include "accelerators/accelerator.h"
 #include "base/geometry.h"
@@ -15,16 +15,16 @@
 #include "input/event_sink.h"
 #include "input/types.h"
 
-namespace cutefish::input {
+namespace dot::input {
 class XkbTracker;
 }
 
-namespace cutefish::wm {
+namespace dot::wm {
 class WindowCycleController;
 class WindowManager;
-} // namespace cutefish::wm
+} // namespace dot::wm
 
-namespace cutefish::accelerators {
+namespace dot::accelerators {
 
 class AcceleratorController;
 
@@ -84,6 +84,6 @@ private:
     Accelerator m_repeatAccelerator;
 };
 
-} // namespace cutefish::accelerators
+} // namespace dot::accelerators
 
-#endif // CUTEFISH_ACCELERATORS_ACCELERATOR_FILTER_H_
+#endif // DOT_ACCELERATORS_ACCELERATOR_FILTER_H_

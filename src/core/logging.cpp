@@ -4,21 +4,21 @@
 
 #include "core/logging.h"
 
-namespace cutefish::core {
+namespace dot::core {
 
 void setLoggingRules(std::string_view rules)
 {
     base::logging::setRules(rules);
 }
 
-} // namespace cutefish::core
+} // namespace dot::core
 
-const cutefish::core::LogCategory cfWayland("cutefish.wayland");
-const cutefish::core::LogCategory cfSession("cutefish.session");
-const cutefish::core::LogCategory cfDrm("cutefish.drm");
-const cutefish::core::LogCategory cfRender("cutefish.render");
-const cutefish::core::LogCategory cfScene("cutefish.scene");
-const cutefish::core::LogCategory cfCompositor("cutefish.compositor");
-const cutefish::core::LogCategory cfInput("cutefish.input");
-const cutefish::core::LogCategory cfInputTransitions("cutefish.input.transitions");
-const cutefish::core::LogCategory cfCursorTransitions("cutefish.cursor.transitions");
+const dot::core::LogCategory cfWayland("dot.wayland");
+const dot::core::LogCategory cfSession("dot.session");
+const dot::core::LogCategory cfDrm("dot.drm");
+const dot::core::LogCategory cfRender("dot.render");
+const dot::core::LogCategory cfScene("dot.scene");
+const dot::core::LogCategory cfCompositor("dot.compositor");
+const dot::core::LogCategory cfInput("dot.input");
+const dot::core::LogCategory cfInputTransitions("dot.input.transitions");
+const dot::core::LogCategory cfCursorTransitions("dot.cursor.transitions");

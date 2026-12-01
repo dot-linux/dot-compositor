@@ -4,8 +4,8 @@
 
 // Development-only WM controls, installed only by explicit demo options.
 
-#ifndef CUTEFISH_WM_DEMO_CONTROLLER_H_
-#define CUTEFISH_WM_DEMO_CONTROLLER_H_
+#ifndef DOT_WM_DEMO_CONTROLLER_H_
+#define DOT_WM_DEMO_CONTROLLER_H_
 
 #include <functional>
 #include <vector>
@@ -14,11 +14,11 @@
 #include "base/timer.h"
 #include "input/event_sink.h"
 
-namespace cutefish::input {
+namespace dot::input {
 class InputManager;
 }
 
-namespace cutefish::wm {
+namespace dot::wm {
 
 class Window;
 class WindowManager;
@@ -64,6 +64,6 @@ private:
     base::Timer m_scriptTimer;
 };
 
-} // namespace cutefish::wm
+} // namespace dot::wm
 
-#endif // CUTEFISH_WM_DEMO_CONTROLLER_H_
+#endif // DOT_WM_DEMO_CONTROLLER_H_
