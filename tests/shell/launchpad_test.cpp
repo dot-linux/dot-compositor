@@ -417,12 +417,13 @@ TEST(LaunchpadSearchTest, MatchesTheQtLauncherOnTheReferenceApplications)
     applications.scan();
     ASSERT_TRUE(test::runUntil([&] { return launchpad.applications().count() == int(std::size(apps)); }));
 
+    // The id takes part in the match. The old id "cutefish-filemanager" contained "te", "dot-filemanager" does not.
     launchpad.applications().search("te");
     std::vector<std::string> found;
     for (const auto &item : launchpad.applications().rows())
         found.push_back(item.id);
     EXPECT_EQ(found, (std::vector<std::string>{
-                             "chromium", "dot-filemanager", "com.mitchellh.ghostty", "google-chrome",
+                             "chromium", "com.mitchellh.ghostty", "google-chrome",
                              "libreoffice-startcenter", "libreoffice-draw", "libreoffice-impress", "libreoffice-math",
                              "libreoffice-writer", "dot-screenshot", "dot-settings",
                              "dev.lizardbyte.app.Sunshine", "dot-terminal", "org.gnome.TextEditor",
