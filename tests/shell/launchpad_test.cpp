@@ -417,7 +417,8 @@ TEST(LaunchpadSearchTest, MatchesTheQtLauncherOnTheReferenceApplications)
     applications.scan();
     ASSERT_TRUE(test::runUntil([&] { return launchpad.applications().count() == int(std::size(apps)); }));
 
-    // The id takes part in the match. The old id "cutefish-filemanager" contained "te", "dot-filemanager" does not.
+    // The id takes part in the match. The old ids all contained "te" (cu-te-fish); the dot- ids do not, so Files,
+    // Settings, Video Player and Calendar are not found by "te" any more.
     launchpad.applications().search("te");
     std::vector<std::string> found;
     for (const auto &item : launchpad.applications().rows())
@@ -425,8 +426,8 @@ TEST(LaunchpadSearchTest, MatchesTheQtLauncherOnTheReferenceApplications)
     EXPECT_EQ(found, (std::vector<std::string>{
                              "chromium", "com.mitchellh.ghostty", "google-chrome",
                              "libreoffice-startcenter", "libreoffice-draw", "libreoffice-impress", "libreoffice-math",
-                             "libreoffice-writer", "dot-screenshot", "dot-settings",
+                             "libreoffice-writer", "dot-screenshot", 
                              "dev.lizardbyte.app.Sunshine", "dot-terminal", "org.gnome.TextEditor",
-                             "dot-system-monitor", "dot-video-player", "dot-text-editor",
-                             "dot-calendar", "ai.storyteller.photocraft", "firefox"}));
+                             "dot-system-monitor", "dot-text-editor",
+                             "ai.storyteller.photocraft", "firefox"}));
 }
