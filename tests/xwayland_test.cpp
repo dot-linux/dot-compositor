@@ -1764,7 +1764,7 @@ TEST_F(XwaylandTest, ClipboardBothDirectionsAndIncrementalTransfers)
     auto targets = intern(c, "TARGETS");
     auto utf8 = intern(c, "UTF8_STRING");
     auto incr = intern(c, "INCR");
-    auto property = intern(c, "CUTefish_TEST_SELECTION");
+    auto property = intern(c, "DOT_TEST_SELECTION");
     auto managerAtom = intern(c, "CLIPBOARD_MANAGER");
     auto saveTargets = intern(c, "SAVE_TARGETS");
     const std::string mime = "text/plain;charset=utf-8";
